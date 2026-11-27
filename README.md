@@ -1,4 +1,4 @@
-# study-sprint-planner
+# sprintly-study
 
 Give it an exam date, your topics and how many hours a day you have. Get a day-by-day plan and a calendar file.
 
