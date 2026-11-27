@@ -1,0 +1,13 @@
+{
+  "goal": "Sample certification exam",
+  "exam_date": "2027-01-15",
+  "hours_per_day": 1.5,
+  "days_off": ["Fri"],
+  "start_time": "20:00",
+  "topics": [
+    {"name": "Domain 1: Core concepts", "weight": 3, "difficulty": 2},
+    {"name": "Domain 2: Process", "weight": 3, "difficulty": 3},
+    {"name": "Domain 3: Tools", "weight": 2, "difficulty": 1},
+    {"name": "Practice questions", "weight": 2, "difficulty": 2}
+  ]
+}
